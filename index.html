@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2c">
+<title>آية وحكاية | Aya & Hikaya</title>
+<style>
+:root{--navy:#101a2c;--panel:#19263b;--gold:#e7bd70;--cream:#fff8e9;--muted:#bdc7d6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#293b57 0,transparent 35%),var(--navy);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.8}button{font:inherit;cursor:pointer}.wrap{width:min(1100px,92%);margin:auto}.top{padding:22px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff20}.brand{font-size:1.35rem;font-weight:800;color:var(--gold)}.brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:400;direction:ltr;text-align:right}.hero{padding:68px 0 46px;text-align:center}.eyebrow{color:var(--gold);letter-spacing:.08em}.hero h1{font-size:clamp(2rem,6vw,4rem);line-height:1.3;margin:12px 0}.hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:1.08rem}.section{padding:24px 0 64px}.section h2{color:var(--gold);font-size:1.65rem}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:linear-gradient(145deg,#21324b,#172338);border:1px solid #ffffff18;border-radius:20px;padding:22px;min-height:220px;display:flex;flex-direction:column}.art{height:90px;border-radius:14px;background:linear-gradient(135deg,#bd9658,#354b67);display:grid;place-items:center;font-size:2.7rem;margin-bottom:15px}.card h3{margin:0;color:var(--cream)}.card p{color:var(--muted);margin:8px 0 18px}.btn{border:0;border-radius:12px;padding:10px 18px;background:var(--gold);color:#182235;font-weight:700}.btn.secondary{background:#ffffff14;color:var(--cream);border:1px solid #ffffff30}.card .btn{margin-top:auto;align-self:flex-start}.reader{display:none;padding:26px 0 60px}.reader.active{display:block}.home.hidden{display:none}.reader-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.progress{height:7px;background:#ffffff20;border-radius:9px;overflow:hidden;margin:20px 0}.progress span{display:block;height:100%;background:var(--gold);width:16.66%;transition:width .25s}.scene{background:linear-gradient(145deg,#263b56,#172338);border:1px solid #ffffff20;border-radius:22px;padding:clamp(22px,5vw,42px);min-height:280px}.scene-art{font-size:4rem;text-align:center;margin-bottom:12px}.scene h2{color:var(--gold);margin:0 0 10px}.scene p{font-size:1.1rem;color:var(--cream)}.reference{color:var(--muted);font-size:.92rem;border-top:1px solid #ffffff20;padding-top:14px;margin-top:22px}.controls{display:flex;justify-content:space-between;gap:12px;margin-top:18px}.note{color:var(--muted);font-size:.9rem;margin-top:32px}footer{text-align:center;border-top:1px solid #ffffff20;padding:22px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header class="top wrap"><div class="brand">آية وحكاية<small>AYA & HIKAYA</small></div><span class="eyebrow">رحلة بين الآية والحكاية</span></header>
+<main class="wrap">
+<section class="home" id="home">
+<div class="hero"><div class="eyebrow">قصص قرآنية تُروى بروح سينمائية</div><h1>حين تُروى الحكاية…<br>تضيء الآية الطريق</h1><p>رحلة هادئة تجمع بين القصة والمشهد والتدبر، وتساعد الأسرة على اكتشاف معاني القصص الواردة في القرآن الكريم.</p></div>
+<div class="section"><h2>ابدأ رحلتك</h2><div class="cards">
+<article class="card"><div class="art">🌌</div><h3>أصحاب الكهف</h3><p>رحلة الإيمان والثبات، من المدينة إلى الكهف ثم الاستيقاظ.</p><button class="btn" onclick="openStory()">ابدأ القصة</button></article>
+<article class="card"><div class="art">🌊</div><h3>قصة نوح عليه السلام</h3><p>قصة السفينة والنجاة كما وردت في القرآن الكريم.</p><button class="btn secondary" onclick="alert('ستُضاف هذه القصة في مرحلة لاحقة.')">قريبًا</button></article>
+<article class="card"><div class="art">⭐</div><h3>قصة إبراهيم عليه السلام</h3><p>مشاهد مختارة من قصة إبراهيم عليه السلام.</p><button class="btn secondary" onclick="alert('ستُضاف هذه القصة في مرحلة لاحقة.')">قريبًا</button></article>
+</div><p class="note">هذه نسخة تجريبية أولية. مواضع الآيات مذكورة للاستدلال، وسيُضاف النص القرآني مضبوطًا من مصدر موثوق في مرحلة المحتوى.</p></div>
+</section>
+<section class="reader" id="reader">
+<div class="reader-head"><button class="btn secondary" onclick="goHome()">← العودة للمكتبة</button><strong>أصحاب الكهف</strong><span id="count">المشهد 1 من 6</span></div>
+<div class="progress"><span id="bar"></span></div>
+<article class="scene"><div class="scene-art" id="sceneArt">🏛️</div><h2 id="sceneTitle">مدينة قديمة</h2><p id="sceneText">في زمنٍ مضى، عاش فتية آمنوا بربهم، وتمسكوا بإيمانهم في مجتمعٍ لم يشاركهم ما اعتقدوه.</p><div class="reference" id="sceneRef">موضع القصة: سورة الكهف، الآيات 9–16.</div></article>
+<div class="controls"><button class="btn secondary" id="prev" onclick="move(-1)" disabled>السابق</button><button class="btn" id="next" onclick="move(1)">المشهد التالي</button></div>
+<p class="note">السرد هنا تلخيص تعريفي، وليس نصًا قرآنيًا أو حوارًا منسوبًا إلى أصحاب القصة. لا يتضمن هذا النموذج تلاوة أو نصًا قرآنيًا غير مُراجع.</p>
+</section>
+</main>
+<footer>آية وحكاية © 2026 — محتوى تجريبي قيد التطوير</footer>
+<script>
+const scenes=[
+{art:"🏛️",title:"مدينة قديمة",text:"في زمنٍ مضى، عاش فتية آمنوا بربهم، وتمسكوا بإيمانهم في مجتمعٍ لم يشاركهم ما اعتقدوه.",ref:"سورة الكهف، الآيات 9–16."},
+{art:"🌄",title:"الطريق إلى الكهف",text:"ابتعد الفتية عن قومهم، واتجهوا إلى مكانٍ يأوون إليه، راجين رحمة الله وهدايته.",ref:"سورة الكهف، الآيات 10 و16."},
+{art:"🪨",title:"داخل الكهف",text:"كان الكهف موضعًا لرحمة الله وحفظه. وتذكر الآيات كيف شملتهم عناية الله خلال نومهم.",ref:"سورة الكهف، الآيات 11–12 و17–18."},
+{art:"🌤️",title:"الاستيقاظ",text:"وبعد زمنٍ طويل، بعثهم الله من نومهم، فتساءلوا عن المدة التي مكثوها.",ref:"سورة الكهف، الآيات 19–20."},
+{art:"🪙",title:"اكتشاف أمرهم",text:"أرسل الفتية أحدهم إلى المدينة ليأتي بطعام، وهناك ظهرت للناس حقيقة قصتهم.",ref:"سورة الكهف، الآية 21."},
+{art:"✨",title:"العبرة والختام",text:"تدعونا القصة إلى التفكر في قدرة الله، والثبات على الإيمان، وأن علم الغيب لله وحده.",ref:"سورة الكهف، الآيات 22–26."}
+];
+let current=0;
+function openStory(){document.getElementById('home').classList.add('hidden');document.getElementById('reader').classList.add('active');render()}
+function goHome(){document.getElementById('reader').classList.remove('active');document.getElementById('home').classList.remove('hidden')}
+function move(d){current=Math.max(0,Math.min(scenes.length-1,current+d));render()}
+function render(){const s=scenes[current];document.getElementById('sceneArt').textContent=s.art;document.getElementById('sceneTitle').textContent=s.title;document.getElementById('sceneText').textContent=s.text;document.getElementById('sceneRef').textContent='موضع القصة: '+s.ref;document.getElementById('count').textContent='المشهد '+(current+1)+' من 6';document.getElementById('bar').style.width=((current+1)/6*100)+'%';document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===5?'العودة للمكتبة':'المشهد التالي';}
+document.getElementById('next').addEventListener('click',()=>{if(current===5)goHome()});
+</script>
+</body>
+</html>
